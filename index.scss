@@ -1,0 +1,53 @@
+#app {
+    border: dashed black 1px;
+    display: inline-block;
+    padding: 0 20px;
+
+    label , li {
+        padding: 5px;
+        border-radius: 5px;
+    }
+
+    input[type=radio]{
+        margin:8px;
+    }
+
+    label:hover{
+        cursor: pointer;
+        background-color: lightgray;
+    }
+}
+
+ul{
+    list-style: none;
+}
+
+li {
+    margin: 2px;
+    width: 17ch;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    background-color: rgb(211,254,211);
+
+
+.impClass {
+    background-color: rgb(255,202,202);
+}
+
+#ulFound li {
+    text-decoration: line-through;
+    background-color: rgb(230,230,230);
+}
+
+form img {
+    width: 50px;
+}
+li img{
+    float : right;
+    height: 100%;
+}
+
+h4{
+    margin: 0;
+}
